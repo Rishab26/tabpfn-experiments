@@ -42,4 +42,4 @@ tabpfn:
 	cd $(SRC) && ../$(PY) run.py --models v4 v3.5
 
 report:
-	cd $(SRC) && ../$(PY) report.py && ../$(PY) metrics_extra.py
+	cd $(SRC) && ../$(PY) report.py && ../$(PY) metrics_extra.py && ../$(PY) significance.py

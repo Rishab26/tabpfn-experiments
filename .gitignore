@@ -1,15 +1,14 @@
 # secrets
-.env
-tabpfn_key
-# environment / caches
-.venv/
-__pycache__/
-# data (rebuilt by `make data`)
-data/
-# large or raw run artefacts (metrics are in results/results.jsonl)
-results/**/pred_*.npy
-results/pred_*.npy
-results/raw_*.pkl
-results/report_log.txt
+**/.env
+**/tabpfn_key
+# environments / caches
+**/.venv/
+**/__pycache__/
+# data (each day rebuilds its own with `make data`)
+**/data/
+# large or raw run artefacts (metrics live in results/results.jsonl)
+**/results/**/pred_*.npy
+**/results/raw_*.pkl
+**/results/report_log.txt
 # personal notes
-video_script.md
+**/video_script.md
