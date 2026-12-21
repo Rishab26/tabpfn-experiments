@@ -1,6 +1,6 @@
 # What do 10 million rows buy you? TabPFN-4 on failing hard drives and late flights
 
-**Track: Apply it.** Two public datasets with 10M training rows each, one
+**Track:** Apply two public datasets with 10M training rows each, one
 classification and one regression. On each we ran TabPFN-4 at 100k → 10M rows,
 TabPFN-3.5 at 100k and 1M, and LightGBM at every size, all scored on the same
 held-out future month.
