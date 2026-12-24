@@ -26,6 +26,20 @@ predicting with all three members would have gone over the daily token limit.
 [Autofit's session report](results/autofit-report-711d6e.html) (download and open in a
 browser) · [the code of every experiment](autofit_experiments/)
 
+## How to read the leaderboard score
+
+**0.83819 uses no public-leaderboard fitting and no one else's predictions.** We chose the
+blend on fold 0, not by its public score, and made two submissions in all.
+
+That matters in this competition. On 24 December the leader had 0.84610, and several public
+notebooks score above 0.84. One of them,
+[NARWHAL](https://www.kaggle.com/code/omralinovtllama/s6e12-narwhal-public-super-blend),
+openly explains how: it combines the public scores of about 900 submissions to estimate the
+hidden public labels, then re-sorts its predictions to match. The public score covers about
+20% of the test rows, so that kind of gain is not expected to carry over to the final
+ranking. We do not know how every team above 0.84 got there. The best stacks we found that
+rely on cross-validation instead score about 0.8388 to 0.8389, using hundreds of public models.
+
 ## What we told Autofit, and what it changed
 
 We analysed the data before spending tokens, then passed on what we found. Every
