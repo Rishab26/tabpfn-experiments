@@ -12,3 +12,9 @@
 **/results/report_log.txt
 # personal notes
 **/video_script.md
+# other people's Kaggle notebooks, prediction files, local Autofit pages
+day-02-autofit/research/
+day-02-autofit/submissions/
+day-02-autofit/explainer/
+/autofit-live-*.html
+/autofit-report-*.html
