@@ -14,8 +14,12 @@ and it is not a top leaderboard result.**
 | Plain TabPFN-4 (Autofit's baseline), fold 0 | 0.83639 |
 | Best single Autofit experiment (008), fold 0 | 0.83675 |
 | **Autofit ensemble (50% 008, 25% baseline, 25% 003), fold 0** | **0.83694** |
-| **Kaggle public leaderboard, experiment 005** (submitted 23 Dec) | **0.83750** |
-<!--LB-->
+| Kaggle public leaderboard, experiment 005 (submitted 23 Dec) | 0.83750 |
+| **Kaggle public leaderboard, 50/50 blend of 008 and plain TabPFN-4** (submitted 24 Dec) | **0.83819** |
+
+The 0.83819 submission ranked about 1,178th of 2,802 teams on 24 December. On fold 0 that
+two-model blend scored 0.83688. We used it instead of the full Autofit ensemble because
+predicting with all three members would have gone over the daily token limit.
 
 ![Scores on fold 0](results/scores.png)
 
